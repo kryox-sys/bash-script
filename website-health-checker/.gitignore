@@ -1,0 +1,14 @@
+# Logs & runtime outputs
+*.log
+error.log
+
+# Backups / archives
+*.tar.gz
+*.tgz
+*.zip
+
+# Temp & editor files
+*.tmp
+*.swp
+*~
+.DS_Store
